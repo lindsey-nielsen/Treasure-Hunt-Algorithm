@@ -27,6 +27,12 @@ L
 - Each road connects ui and vi with weight wi
 - L = treasure distance from capital
 
+# Output Format
+In city: N1
+On the road: N2
+- N1 = number of treasures
+- N2 = number of treasures
+
 # Compiling and Running
 javac src/Main.java
 java Main < test/test_1.txt
