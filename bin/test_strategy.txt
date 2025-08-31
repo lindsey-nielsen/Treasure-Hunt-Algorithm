@@ -1,0 +1,33 @@
+Code Summary
+The findRoadTreasures function iterates through all edges in the graph, checking for potential treasure locations. It calculates distances from both ends of the road (u_v and v_u) to determine if a treasure can be located on that road.
+
+Key Aspects
+1. Uses Boolean array to avoid processing the same edge twice.
+2. Calculates potential treasure locations from both directions of each road.
+3. Check if the calculated treasure is actually on the road.
+4. Verifies that the path to the treasure is the shortest from the capital. 
+5. Handles the case of two treasures on the same road. 
+
+Test Cases
+I decided to create these two test cases because they were the most challenging ones to complete.
+
+Test Case 1: Multiple Treasures on the Same Road 
+Expected Output:
+In city: 0
+On the road: 4
+Explanation: There are two treasures on (2, 3) and two treasures on (4, 5).
+
+Test Case 2: Shortest Path to Treasure
+Expected Output:
+In city: 0
+On the road: 2
+Explanation: There is one treasure on (1, 6) and one treasure on (3, 4).
+
+Testing Process
+1. I started by working on achieving the first test case, which required ensuring the code could identify 
+and count when there were multiple treasures on the same road. I did this by finding the position of both 
+treasures on this road, and seeing if they were at the same or different positions.
+2. I moved on to the second test case. I added in checks to verify that the path to a potential treasure location 
+was the shortest from the capital. 
+3. Throughout this process, I continuously re-tested previous test cases to ensure that new changes did not mess 
+up existing functionality.
