@@ -10,10 +10,15 @@ The solution is built using **Dijkstra's Algorithm** to compute shortest paths f
 
 # Input Format
 C R S
+
 u1 v1 w1
+
 u2 v2 w2
+
 ...
+
 uR vR wR
+
 L
 
 - C = number of cities
